@@ -1,0 +1,15 @@
+Hope Town website font subsets
+
+Cormorant Garamond, italic, Latin subset
+Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+Licensed under the SIL Open Font License, Version 1.1.
+The license text is in OFL-Cormorant.txt in this directory.
+Source: https://github.com/CatharsisFonts/Cormorant
+
+Noto Serif SC, subset of the glyphs used on this site
+Copyright 2017-2022 Adobe (http://www.adobe.com/), with Reserved Font Name "Source".
+Licensed under the SIL Open Font License, Version 1.1.
+https://scripts.sil.org/OFL
+https://fonts.google.com/noto/specimen/Noto+Serif+SC
+
+These files are subsets for the Hope Town site. They are not the complete fonts.
