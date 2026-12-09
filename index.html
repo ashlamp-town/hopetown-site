@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hope Town / 希望镇</title>
+  <meta name="description" content="希望镇（Hope Town）官方页面。边陲小镇的黄昏还亮着灯。训练、交易、结队；南门远征，北门是可以试玩的横版讨伐。">
+  <link rel="canonical" href="https://hopetown.win/">
+  <meta name="theme-color" content="#161c31">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hope Town / 希望镇">
+  <meta property="og:title" content="Hope Town / 希望镇">
+  <meta property="og:description" content="A border town at dusk. The lamps are still lit. 边陲小镇的黄昏还亮着灯。">
+  <meta property="og:url" content="https://hopetown.win/">
+  <meta property="og:image" content="https://hopetown.win/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="676">
+  <meta property="og:image:alt" content="Hope Town / 希望镇。六名角色站在黄昏的城垛上。">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hope Town / 希望镇">
+  <meta name="twitter:description" content="边陲小镇的黄昏还亮着灯。A border town at dusk. The lamps are still lit.">
+  <meta name="twitter:image" content="https://hopetown.win/assets/og.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-italic-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/noto-serif-sc-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/poster.webp" as="image" type="image/webp" imagesrcset="assets/poster-960.webp 960w, assets/poster.webp 1600w" imagesizes="(max-width: 860px) 92vw, 46vw">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    try {
+      if (localStorage.getItem("hopetown-lang") === "en") {
+        document.documentElement.lang = "en";
+        document.documentElement.dataset.lang = "en";
+      }
+    } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Hope Town",
+    "alternateName": "希望镇",
+    "url": "https://hopetown.win/",
+    "inLanguage": ["zh-Hans", "en"],
+    "genre": "Role-playing",
+    "image": "https://hopetown.win/assets/og.jpg",
+    "description": "Hope Town (希望镇) is a border town at dusk. Train, trade, and fight as a party. Three expeditions lie past the South Gate. A side-scrolling demo waits past the North Gate.",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "赞美明天"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#story">
+    <span class="lang-zh">跳到故事</span>
+    <span class="lang-en">Skip to the story</span>
+  </a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path fill="#e6c27a" d="M16 4.8c.3 1.7-.3 2.9-1.4 3.7 2.5.3 4.7 2.1 4.7 4.7 0 1.7-.8 3.1-1.9 3.9h-2.8c-1.1-.8-1.9-2.2-1.9-3.9 0-2.6 2.2-4.4 4.7-4.7-.9-.8-1.5-2-1.4-3.7z"/>
+          <path fill="#e6c27a" d="M12.6 19.2h6.8l.7 1.7h-8.2l.7-1.7zm-1.3 2.7h9.4l.8 1.7H10.5l.8-1.7zM11 25.4h10v1.7H11z"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-en">Hope Town</span>
+          <span class="brand-zh">希望镇</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#story"><span class="lang-zh">故事</span><span class="lang-en">Story</span></a>
+        <a href="#town"><span class="lang-zh">城镇</span><span class="lang-en">Town</span></a>
+        <a href="#classes"><span class="lang-zh">职业</span><span class="lang-en">Classes</span></a>
+        <a href="#papers"><span class="lang-zh">白皮书</span><span class="lang-en">Papers</span></a>
+        <a href="#gallery"><span class="lang-zh">画廊</span><span class="lang-en">Gallery</span></a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang" role="group" aria-label="语言 Language">
+          <button type="button" data-set-lang="zh" aria-pressed="true">中文</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-header" href="https://ashlamp-town.github.io/hopetown/?v=20261207b">
+          <span class="lang-zh">进入游戏</span><span class="lang-en">Play</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">《赞美明天》</p>
+          <h1>
+            <span class="hero-en">Hope Town</span>
+            <span class="hero-zh">希望镇</span>
+          </h1>
+          <p class="tagline">
+            <span class="lang-zh">边陲小镇的黄昏还亮着灯。</span>
+            <span class="lang-en">A border town at dusk. The lamps are still lit.</span>
+          </p>
+          <p class="lede">
+            <span class="lang-zh">在镇上训练、交易、结队。南门是三条彼此独立的远征。北门是一段已经可以试玩的横版讨伐。</span>
+            <span class="lang-en">Train, trade, and form a party in town. Three separate expeditions wait past the South Gate. A side-scrolling demo is playable past the North Gate.</span>
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-hero" href="https://ashlamp-town.github.io/hopetown/?v=20261207b">进入游戏 / Play</a>
+          </div>
+          <p class="fine">
+            <span class="lang-zh">北门的横版讨伐已经可以试玩。成长与背包尚未正式接入。</span>
+            <span class="lang-en">The North Gate foray is playable. Growth and the backpack are not part of this build.</span>
+          </p>
+        </div>
+        <figure class="hero-art">
+          <img
+            src="assets/poster.webp"
+            srcset="assets/poster-960.webp 960w, assets/poster.webp 1600w"
+            sizes="(max-width: 860px) 92vw, 46vw"
+            width="1600"
+            height="900"
+            alt="六名角色站在黄昏的石砌城垛上，背后是山与落日。Six companions on a stone battlement at sunset."
+            fetchpriority="high"
+            decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="story">
+      <div class="wrap story-grid">
+        <div>
+          <p class="kicker"><span class="lang-zh">故事背景</span><span class="lang-en">Story</span></p>
+          <h2><span class="lang-zh">灯火犹在</span><span class="lang-en">The lamps are still lit</span></h2>
+          <div class="prose">
+            <p>
+              <span class="lang-zh">希望镇是边陲的一座小镇。黄昏把石板路和城垛染暖，灯火还亮着。人在这里经营角色：训练、交易、结队，然后走向一座城门。</span>
+              <span class="lang-en">Hope Town is a small town on the border. Dusk warms the cobbles and the battlements, and the lamps are still lit. You keep a character here: train, trade, form a party, and choose a gate.</span>
+            </p>
+            <p>
+              <span class="lang-zh">南门通往三座彼此独立的地下城，三条互不重叠的远征。北门离开镇子之后，进入《赞美明天》的动作试玩，四幕横版讨伐：北门晒草坡、白溪磨坊、鹿影古道、裂谷山口。胜、负，或中途退出，都会回到镇上北侧的出生点附近。这一路目前跟随单人剑士「一线金」。成长与背包尚未正式接入，试玩里还没有这两项。</span>
+              <span class="lang-en">The South Gate opens onto three dungeons, each its own expedition. Past the North Gate, the action demo of 《赞美明天》 begins: four side-scrolling chapters — the grass slope beyond the North Gate, White Creek Mill, Deer-Shadow Road, and Rift Pass. Win, lose, or leave early, and you return near the north side of town. For now that road follows the swordsman 一线金 alone. Growth and the backpack are not part of the demo.</span>
+            </p>
+            <p>
+              <span class="lang-zh">镇上的战斗是队伍战。六个职业的样子已经定下。整部故事称作《赞美明天》。玩家看见的标题，是希望镇 / Hope Town。</span>
+              <span class="lang-en">Battles in town are fought as a party. The six classes already have their faces. The parent tale is 《赞美明天》. The title players see is Hope Town.</span>
+            </p>
+          </div>
+        </div>
+        <aside class="pull">
+          <p class="pull-mark" aria-hidden="true">§</p>
+          <blockquote>
+            <p>《灯火犹在》</p>
+          </blockquote>
+          <p class="pull-note">
+            <span class="lang-zh">标题的曲子。镇子自己的曲子叫《希望镇的黄昏》。</span>
+            <span class="lang-en">The title theme. The town theme is 《希望镇的黄昏》.</span>
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="sheet sheet-tight" id="town">
+      <div class="wrap">
+        <p class="kicker"><span class="lang-zh">城镇</span><span class="lang-en">The town</span></p>
+        <h2><span class="lang-zh">这座镇子</span><span class="lang-en">The town</span></h2>
+        <p class="section-lead">
+          <span class="lang-zh">这些地方已经在镇子里。</span>
+          <span class="lang-en">These places already stand in town.</span>
+        </p>
+        <dl class="places">
+          <div>
+            <dt><span class="cn">公告栏</span><span class="latin">Notice board</span></dt>
+            <dd>
+              <span class="lang-zh">公共消息与结果公示。</span>
+              <span class="lang-en">Public news and posted results.</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="cn">公会</span><span class="latin">Guild</span></dt>
+            <dd>
+              <span class="lang-zh">队伍与挑战。</span>
+              <span class="lang-en">Parties and challenges.</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="cn">商店</span><span class="latin">Shop</span></dt>
+            <dd>
+              <span class="lang-zh">眼下以铁器交易为主。</span>
+              <span class="lang-en">Trade is in iron goods for now.</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="cn">雕像</span><span class="latin">Statue</span></dt>
+            <dd>
+              <span class="lang-zh">金币与令状。</span>
+              <span class="lang-en">Coin and writs.</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="cn">训练场</span><span class="latin">Training ground</span></dt>
+            <dd>
+              <span class="lang-zh">可以训练。服务器上的冷却大约十二小时。</span>
+              <span class="lang-en">Training, with a server cooldown of about twelve hours.</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="cn">竞技场</span><span class="latin">Arena</span></dt>
+            <dd>
+              <span class="lang-zh">对战。</span>
+              <span class="lang-en">Battles.</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="cn">打铁铺</span><span class="latin">Forge</span></dt>
+            <dd>
+              <span class="lang-zh">锻造。</span>
+              <span class="lang-en">Smithing.</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="cn">教堂</span><span class="latin">Church</span></dt>
+            <dd>
+              <span class="lang-zh">治疗。</span>
+              <span class="lang-en">Healing.</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="cn">饭堂</span><span class="latin">Canteen</span></dt>
+            <dd>
+              <span class="lang-zh">歇息。</span>
+              <span class="lang-en">Rest.</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="cn">南门</span><span class="latin">South Gate</span></dt>
+            <dd>
+              <span class="lang-zh">三座彼此独立的地下城，三条远征。</span>
+              <span class="lang-en">Three dungeons, three separate expeditions.</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="cn">北门</span><span class="latin">North Gate</span></dt>
+            <dd>
+              <span class="lang-zh">离开后进入四幕横版讨伐的试玩。结束后回到镇北。</span>
+              <span class="lang-en">Leave town for the four-chapter side-scrolling demo. You come back to the north side.</span>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="sheet" id="classes">
+      <div class="wrap">
+        <p class="kicker"><span class="lang-zh">职业</span><span class="lang-en">Classes</span></p>
+        <h2><span class="lang-zh">六个职业</span><span class="lang-en">Six classes</span></h2>
+        <p class="section-lead">
+          <span class="lang-zh">插画里的六个人，就是镇上队伍战的六个职业。</span>
+          <span class="lang-en">The six figures in the art are the six classes of the town’s party battles.</span>
+        </p>
+        <ol class="class-grid">
+          <li>
+            <span class="num">01</span>
+            <h3><span class="cn">剑士</span><span class="latin">Swordsman</span></h3>
+            <p>
+              <span class="lang-zh">橙发，黄腰带，步子很轻的剑客。</span>
+              <span class="lang-en">Orange hair, a yellow sash, a light-footed swordsman.</span>
+            </p>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <h3><span class="cn">弓箭手</span><span class="latin">Archer</span></h3>
+            <p>
+              <span class="lang-zh">银白发，深肤色的女弓手。</span>
+              <span class="lang-en">Silver-white hair. A dark-skinned woman with a bow.</span>
+            </p>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <h3><span class="cn">重甲</span><span class="latin">Heavy armor</span></h3>
+            <p>
+              <span class="lang-zh">粉与洋红的头发，持枪，蓝白十字盾。<span class="nowrap">女骑士</span>。</span>
+              <span class="lang-en">Magenta hair, a spear, and a blue-and-white cross shield. A woman knight.</span>
+            </p>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <h3><span class="cn">骑士</span><span class="latin">Knight</span></h3>
+            <p>
+              <span class="lang-zh">青绿发，紫外套，华丽的枪骑兵。</span>
+              <span class="lang-en">Teal hair, a purple coat, an ornate lancer.</span>
+            </p>
+          </li>
+          <li>
+            <span class="num">05</span>
+            <h3><span class="cn">盗贼</span><span class="latin">Thief</span></h3>
+            <p>
+              <span class="lang-zh">紫发，红夹克，双匕首。</span>
+              <span class="lang-en">Purple hair, a red jacket, a pair of daggers.</span>
+            </p>
+          </li>
+          <li>
+            <span class="num">06</span>
+            <h3><span class="cn">战士</span><span class="latin">Warrior</span></h3>
+            <p>
+              <span class="lang-zh">灰发络腮胡，绿背心，补丁裤，斧手。</span>
+              <span class="lang-en">Grey hair and a beard, a green vest, patched trousers, an axe.</span>
+            </p>
+          </li>
+        </ol>
+        <figure class="sheet-art">
+          <button type="button" class="shot" data-full="assets/classes.webp">
+            <img
+              src="assets/classes.webp"
+              width="960"
+              height="960"
+              alt="六个职业的全身立绘。上排自左向右：剑士、弓箭手、重甲。下排：骑士、盗贼、战士。Full-body art of the six classes, in that order."
+              loading="lazy"
+              decoding="async">
+          </button>
+          <figcaption>
+            <span class="lang-zh">六个职业。上排：剑士、弓箭手、重甲。下排：骑士、盗贼、战士。</span>
+            <span class="lang-en">The six classes. Top: swordsman, archer, heavy armor. Bottom: knight, thief, warrior.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band" id="north">
+      <div class="wrap">
+        <p class="kicker"><span class="lang-zh">北门</span><span class="lang-en">North Gate</span></p>
+        <h2><span class="lang-zh">北门之外</span><span class="lang-en">Beyond the North Gate</span></h2>
+        <p class="section-lead light">
+          <span class="lang-zh">出了北门，是单人剑士「一线金」的四幕横版讨伐。这一段现在就能玩。成长与背包还没有接进这趟试玩。</span>
+          <span class="lang-en">Outside the North Gate is a four-chapter side-scrolling foray with the swordsman 一线金. That demo is playable now. Growth and the backpack are not in it.</span>
+        </p>
+        <ol class="path">
+          <li>
+            <span class="num">I</span>
+            <span class="cn">北门晒草坡</span>
+            <span class="latin">Grass slope</span>
+          </li>
+          <li>
+            <span class="num">II</span>
+            <span class="cn">白溪磨坊</span>
+            <span class="latin">White Creek Mill</span>
+          </li>
+          <li>
+            <span class="num">III</span>
+            <span class="cn">鹿影古道</span>
+            <span class="latin">Deer-Shadow Road</span>
+          </li>
+          <li>
+            <span class="num">IV</span>
+            <span class="cn">裂谷山口</span>
+            <span class="latin">Rift Pass</span>
+          </li>
+        </ol>
+
+        <div class="motifs" id="music">
+          <h2 class="motifs-title"><span class="lang-zh">希望之灯</span><span class="lang-en">The lamp of hope</span></h2>
+          <p class="section-lead light">
+            <span class="lang-zh">音乐上的四条母题。</span>
+            <span class="lang-en">Four musical motifs.</span>
+          </p>
+          <ul>
+            <li>
+              <span class="motif-title">《灯火犹在》</span>
+              <span class="motif-role"><span class="lang-zh">标题</span><span class="lang-en">Title</span></span>
+            </li>
+            <li>
+              <span class="motif-title">《希望镇的黄昏》</span>
+              <span class="motif-role"><span class="lang-zh">镇子</span><span class="lang-en">The town</span></span>
+            </li>
+            <li>
+              <span class="motif-title">《一线金 · 拔刃》</span>
+              <span class="motif-role"><span class="lang-zh">战斗</span><span class="lang-en">Battle</span></span>
+            </li>
+            <li>
+              <span class="motif-title">《赞美明天 · 六幕序曲》</span>
+              <span class="motif-role"><span class="lang-zh">开场六幕</span><span class="lang-en">Opening, six scenes</span></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="papers">
+      <div class="wrap">
+        <p class="kicker"><span class="lang-zh">白皮书</span><span class="lang-en">Papers</span></p>
+        <h2><span class="lang-zh">白皮书</span><span class="lang-en">Papers</span></h2>
+        <p class="section-lead">
+          <span class="lang-zh">较早的文档里，这座镇子可能仍被写成「灰灯镇」或 Ashlamp Town。玩家现在看见的名字是 Hope Town / 希望镇。</span>
+          <span class="lang-en">Older documents may still call this town 灰灯镇 or Ashlamp Town. The name players see now is Hope Town / 希望镇.</span>
+        </p>
+        <div class="paper-grid">
+          <a class="paper" href="https://mellow-pebble-mcmcug.pages.grok.bot/" target="_blank" rel="noopener noreferrer">
+            <span class="paper-kicker">ZH</span>
+            <span class="paper-title"><span class="lang-zh">中文白皮书</span><span class="lang-en">White paper in Chinese</span></span>
+            <span class="paper-note"><span class="lang-zh">文中可能仍写着灰灯镇。</span><span class="lang-en">The text may still say 灰灯镇.</span></span>
+            <span class="paper-go"><span class="lang-zh">阅读</span><span class="lang-en">Read</span> →</span>
+          </a>
+          <a class="paper" href="https://ashlamp-town-white-paper-sbpl.pages.grok.bot/" target="_blank" rel="noopener noreferrer">
+            <span class="paper-kicker">EN</span>
+            <span class="paper-title"><span class="lang-zh">英文白皮书</span><span class="lang-en">White paper in English</span></span>
+            <span class="paper-note"><span class="lang-zh">文中可能仍写着 Ashlamp Town。</span><span class="lang-en">The text may still say Ashlamp Town.</span></span>
+            <span class="paper-go"><span class="lang-zh">阅读</span><span class="lang-en">Read</span> →</span>
+          </a>
+        </div>
+        <p class="handbook">
+          <a href="https://ashlamp-town-data-handbook-ekzi.pages.grok.bot/" target="_blank" rel="noopener noreferrer">
+            <span class="lang-zh">英文数据手册</span><span class="lang-en">English data handbook</span>
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="wrap">
+        <p class="kicker"><span class="lang-zh">画廊</span><span class="lang-en">Gallery</span></p>
+        <h2><span class="lang-zh">画廊</span><span class="lang-en">Gallery</span></h2>
+        <p class="section-lead light">
+          <span class="lang-zh">开场、镇街，与六个职业。</span>
+          <span class="lang-en">The opening, the street, and the six classes.</span>
+        </p>
+        <div class="gallery">
+          <figure>
+            <button type="button" class="shot" data-full="assets/street.webp">
+              <img
+                src="assets/street.webp"
+                srcset="assets/street-960.webp 960w, assets/street.webp 1600w"
+                sizes="(max-width: 1120px) 92vw, 1080px"
+                width="1600"
+                height="900"
+                alt="橙发剑士与银白发弓箭手站在夜晚的城墙上，远处是塔楼与灯火。A swordsman and an archer on the town wall at night."
+                loading="lazy"
+                decoding="async">
+            </button>
+            <figcaption>
+              <span class="lang-zh">镇街。灯还亮着的夜晚。</span>
+              <span class="lang-en">The street. A night when the lamps are still lit.</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="shot" data-full="assets/poster.webp">
+              <img
+                src="assets/poster.webp"
+                srcset="assets/poster-960.webp 960w, assets/poster.webp 1600w"
+                sizes="(max-width: 1120px) 92vw, 1080px"
+                width="1600"
+                height="900"
+                alt="黄昏城垛上的六名角色。Six companions on the battlement at dusk."
+                loading="lazy"
+                decoding="async">
+            </button>
+            <figcaption>
+              <span class="lang-zh">开场。城垛上的黄昏。</span>
+              <span class="lang-en">Opening. Dusk on the battlement.</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-sheet">
+            <button type="button" class="shot" data-full="assets/classes.webp">
+              <img
+                src="assets/classes.webp"
+                width="960"
+                height="960"
+                alt="六个职业立绘。The six classes."
+                loading="lazy"
+                decoding="async">
+            </button>
+            <figcaption>
+              <span class="lang-zh">六个职业。</span>
+              <span class="lang-en">The six classes.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-en">Hope Town</p>
+        <p class="footer-zh">希望镇</p>
+        <p class="footer-ip">《赞美明天》</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://hopetown.win/">hopetown.win</a>
+        <a href="https://ashlamp-town.github.io/hopetown/?v=20261207b">进入游戏 / Play</a>
+        <a href="#papers"><span class="lang-zh">白皮书</span><span class="lang-en">Papers</span></a>
+      </div>
+      <p class="footer-note">
+        <span class="lang-zh">玩家看见的标题是希望镇 / Hope Town。旧文档里的灰灯镇、Ashlamp Town，指的是同一座镇子的旧称。</span>
+        <span class="lang-en">The title players see is Hope Town / 希望镇. In older documents, 灰灯镇 and Ashlamp Town are the earlier name of this same town.</span>
+      </p>
+    </div>
+  </footer>
+
+  <dialog id="viewer" aria-label="Artwork">
+    <form method="dialog">
+      <button class="viewer-close" aria-label="关闭 Close">×</button>
+    </form>
+    <img id="viewer-img" alt="">
+  </dialog>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>

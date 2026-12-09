@@ -1,0 +1,5 @@
+# Cloudflare Pages project for the static Hope Town site.
+# Deploy the repository root. There is no build step.
+name = "hopetown"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-08"
