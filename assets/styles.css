@@ -329,6 +329,16 @@ h1 { margin: 0; font-weight: 500; }
   align-items: start;
 }
 
+.story-read { margin-top: 1.75rem; }
+
+html[data-lang="zh"] .story-read .paper-kicker {
+  font-family: var(--serif);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: .22em;
+}
+
 h2 {
   margin: 0;
   font-size: clamp(2.15rem, 4.5vw, 3.35rem);
