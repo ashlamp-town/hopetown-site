@@ -299,15 +299,6 @@ h1 { margin: 0; font-weight: 500; }
 
 .hero-actions { margin-top: 1.4rem; }
 
-.fine {
-  margin: .9rem 0 0;
-  max-width: 34rem;
-  color: #cbbda8;
-  font-family: var(--sans);
-  font-size: .88rem;
-  line-height: 1.55;
-}
-
 .hero-art { margin: 0; }
 
 .hero-art img,
@@ -537,7 +528,7 @@ figcaption {
   font-size: 1.05rem;
 }
 
-.motifs { margin-top: 3.2rem; }
+.motifs { margin-top: 0; }
 
 .motifs-title { font-size: clamp(1.8rem, 3vw, 2.5rem); }
 
@@ -613,10 +604,6 @@ figcaption {
   font-weight: 600;
   letter-spacing: .04em;
 }
-
-.handbook { margin: 1.15rem 0 0; font-family: var(--sans); }
-
-.handbook a { color: var(--gold-deep); }
 
 .gallery-section {
   background: #101422;
