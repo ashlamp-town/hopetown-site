@@ -297,7 +297,7 @@ h1 { margin: 0; font-weight: 500; }
 
 .section-lead.light { color: #ddd2c2; }
 
-.hero-actions { margin-top: 1.4rem; }
+.hero-actions { margin-top: 1.7rem; }
 
 .hero-art { margin: 0; }
 
@@ -313,14 +313,10 @@ h1 { margin: 0; font-weight: 500; }
 
 .sheet-tight { padding-top: 0; }
 
-.story-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(14rem, .7fr);
-  gap: 2.5rem;
-  align-items: start;
+.story-read {
+  margin-top: 0;
+  max-width: 28rem;
 }
-
-.story-read { margin-top: 1.75rem; }
 
 html[data-lang="zh"] .story-read .paper-kicker {
   font-family: var(--serif);
@@ -722,7 +718,6 @@ section[id] { scroll-margin-top: 5.4rem; }
 
 @media (max-width: 900px) {
   .hero-grid,
-  .story-grid,
   .paper-grid,
   .places { grid-template-columns: 1fr; }
 
