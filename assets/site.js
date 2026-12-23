@@ -11,6 +11,10 @@
       var on = buttons[i].getAttribute("data-set-lang") === (en ? "en" : "zh");
       buttons[i].setAttribute("aria-pressed", on ? "true" : "false");
     }
+    var links = document.querySelectorAll("[data-href-zh][data-href-en]");
+    for (var j = 0; j < links.length; j++) {
+      links[j].setAttribute("href", en ? links[j].getAttribute("data-href-en") : links[j].getAttribute("data-href-zh"));
+    }
     try {
       localStorage.setItem(KEY, en ? "en" : "zh");
     } catch (e) {}
